@@ -1,0 +1,5 @@
+# Only index.html and img/ are served; everything else stays private.
+.*
+*.md
+wrangler.jsonc
+node_modules
