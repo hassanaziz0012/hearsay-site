@@ -14,3 +14,7 @@ npx wrangler deploy
 ```
 
 `wrangler.jsonc` serves the repo root as static files. `.assetsignore` keeps everything except `index.html` and `img/` off the live site, so add any new public top-level file or folder there with care.
+
+## Author
+
+Built by [Hassan Aziz](https://hassandev.me).
